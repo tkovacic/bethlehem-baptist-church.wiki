@@ -10,6 +10,7 @@ The dependency list of this application platform consists of:
 - morgan 1.9.1
 - pg 8.11.3
 - jest 29.7.0
+- supertest 6.3.3
 
 The technology stack of this application platform consists of:
 - Github Repository
