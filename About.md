@@ -1,4 +1,3 @@
-Welcome to the wiki! 
 This application has been build to help support Bethlehem Baptist Church in Bellville Michigan.
 
 The dependency list of this application platform consists of:
